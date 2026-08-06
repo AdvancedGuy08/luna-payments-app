@@ -1,4 +1,4 @@
-# Luna API
+# Payments API
 
 Асинхронный сервис процессинга платежей с поддержкой idempotency, outbox-паттерна, retry и dead-letter queue.
 
